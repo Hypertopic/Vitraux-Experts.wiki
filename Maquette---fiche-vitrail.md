@@ -1,1 +1,1 @@
-![fiche vitrail](blob:https://drive.google.com/a3cd842d-f956-4015-be20-6fbba691ed9f)
+![fiche vitrail](https://drive.google.com/a3cd842d-f956-4015-be20-6fbba691ed9f)
