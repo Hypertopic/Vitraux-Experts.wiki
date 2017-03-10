@@ -1,0 +1,4 @@
+En tant que doctorant en histoire de l’art sous la direction de Serge Lemoine, je souhaite me consister un cahier de laboratoire sur les vitraux français qui viendra enrichir mon mémoire sur les vitraux en Verre gravé  de la période « 1522 / 1528 ». 
+Pour cela je souhaite croiser différentes sources de données avec la banque d’image des vitraux de l’Aube afin d’y ajouter des références manquantes et de mettre en lumière certains détails /zones de vitraux typique de cette époque qui n’auraient pas été documentés.
+
+J'aimerai pouvoir exporter l'ensemble de mes participations (alimentation d'un catalogue de mémoire)
