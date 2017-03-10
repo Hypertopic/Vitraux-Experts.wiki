@@ -1,0 +1,2 @@
+En tant que participant à une « chasse photographique » de vitraux anciens, en marge d’un colloque organisé au centre des congrès de l’Aube, je recherche des endroits n’étant pas référencés, à ce jour, disposant de vitraux afin d’aller prendre des clichés. 
+Dans le cadre du concours, je compte les soumettre à la communauté et tenter de remporter le prix du meilleur chasseur d’image 2017.
