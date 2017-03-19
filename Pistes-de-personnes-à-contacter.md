@@ -2,7 +2,7 @@ Dans le cadre du projet nous allons devoir récolter des informations au-près d
 
 # Priorités
 
-Les user stories prioritaires sont celles de l'étudiants préparant son mémoire, et celui du diplômé qui désir se créer une réputation. Le chasseur d'images sera le dernier profil à traiter.
+Les user stories prioritaires sont celles de l'étudiants préparant son mémoire, et celui du diplômé qui désire se créer une réputation. Le chasseur d'images sera le dernier profil à traiter.
 
 # Pistes
 
