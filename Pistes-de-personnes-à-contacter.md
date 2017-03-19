@@ -24,7 +24,7 @@ M.BENEL nous a aussi prévenu qu'il avait plusieurs contacts annexes qui pourrai
 
 ### Maître verrier
 
-Nous avons la possibilité de discuter avec un maître verrier, diplômée en histoire de l'art et en chimie. Cette personne est très pointue dans ce domaine et pourrait nous donner des informations sur les mœurs dans ce domaine entre autres.
+Nous avons la possibilité de discuter avec un maître verrier, diplômée en histoire de l'art et en chimie. Cette personne est très pointue dans ce domaine et pourrait nous donner des informations sur les mœurs dans celui-ci entre autres.
 
 ### Archiviste spécialiste des vitraux
 
