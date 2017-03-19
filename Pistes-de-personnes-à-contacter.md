@@ -2,7 +2,10 @@ Dans le cadre du projet nous allons devoir récolter des informations au-près d
 
 # Priorités
 
-Les user stories prioritaires sont celles de l'étudiants préparant son mémoire, et celui du diplômé qui désire se créer une réputation. Le chasseur d'images sera le dernier profil à traiter.
+Trois user stories ont été retenues. Celles-ci ont été triées par ordre dans l'ordre de priorité suivant : 
+1. le diplômé sans activité professionnel désireux de mettre en avant son expérience afin de trouver un emploi
+1. le doctorant préparant son mémoire
+1. le chasseur d'images
 
 # Pistes
 
@@ -10,7 +13,7 @@ Les piste principales vues avec M.BENEL sont les suivantes.
 
 ## Etudiants
 
-Nous pourrions contacter un professeur d'histoire de l'art à la faculté de Troyes. Seul le premier cycle y est suivi, nous devrons donc lui demander des contacts d'étudiants à Reims. Nous avons donc peu de chances de les avoirs en présentiel.
+Nous pourrions contacter un professeur d'histoire de l'art à la faculté de Troyes. Seul le premier cycle y est suivi, nous devrons donc lui demander des contacts d'étudiants à Reims. Nous avons donc peu de chances de les avoir en présentiel.
 
 ##  Diplômé voulant se forger une réputation
 
