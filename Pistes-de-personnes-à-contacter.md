@@ -18,14 +18,20 @@ Nous avons peu de pistes concernant ce profil, mais nous pourrions chercher sur 
 
 ## Chasseur d'images
 
+Le chasseur d'image étant la dernière priorité, nous nous concentrerons sur ce profil plus tard. Comme les diplômés, nous pourrions chercher des contacts sur Facebook via des groupes spécialisés.
+
 ## Divers
 
 M.BENEL nous a aussi prévenu qu'il avait plusieurs contacts annexes qui pourraient nous servir.
 
 ### Maître verrier
 
-Nous avons la possibilité de discuter avec un maître verrier, diplômée en histoire de l'art et en chimie. Cette personne est très pointue dans ce domaine et pourrait nous donner des informations sur les mœurs dans celui-ci entre autres.
+Nous avons la possibilité de discuter avec un maître verrier, diplômée en histoire de l'art et en chimie. Cette personne est très pointue dans ce domaine et pourrait nous donner des informations sur les mœurs dans celui-ci entre autres. Elle est très intéressée par nôtre projet et se fera un grand plaisir de nous renseigner.
 
 ### Archiviste spécialiste des vitraux
 
+C'est une nouvelle archiviste à Troyes, diplômée en histoire de l'art qui pourra peut-être nous diriger vers des experts, ou nous informer sur les profils d'utilisateurs intéressés par nôtre projet.
+
 ### Professeur d'histoire
+
+Nous avons le contact d'une professeur d'histoire qui a deux enfants. Nous ne sommes pas certains que son témoignage pourra vraiment nous être utile. Mais au cas où, nous la mentionnons tout de même.
