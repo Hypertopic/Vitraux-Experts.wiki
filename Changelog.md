@@ -1,0 +1,13 @@
+Ce document a pour but de répertorié ce qui a été fait à chaque séance et d'être au fait de ce qu'il faut faire dans un futur proche.
+
+*Séance du Vendredi 17/03*
+_Réalisé pendant la scéance_
+- Création de l'équipe Slack
+- Sélection de 3 user stories principales (33, 34, 35, par ordre de priorité)
+- Découverte des différent utilisateurs
+- Création de 2 fonctionnalités
+
+_À faire :_
+- Rédiger les fonctionnalités en fonction des user stories
+- Créer le wiki changelog (au lieu de les mettre dans #avancee sur Slack)
+- Faire une résumé au sujet des différents utilisateurs ( @anguadi & @yacine  ) (edited)
