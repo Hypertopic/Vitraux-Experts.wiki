@@ -1,4 +1,4 @@
-Ce document a pour but de répertorié ce qui a été fait à chaque séance et d'être au fait de ce qu'il faut faire dans un futur proche.
+Ce document a pour but de répertorié ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
 ## Séance du Vendredi 17/03
 
