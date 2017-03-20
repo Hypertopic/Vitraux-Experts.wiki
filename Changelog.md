@@ -1,6 +1,7 @@
 Ce document a pour but de répertorié ce qui a été fait à chaque séance et d'être au fait de ce qu'il faut faire dans un futur proche.
 
 *Séance du Vendredi 17/03*
+
 _Réalisé pendant la scéance_
 - Création de l'équipe Slack
 - Sélection de 3 user stories principales (33, 34, 35, par ordre de priorité)
