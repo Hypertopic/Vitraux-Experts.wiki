@@ -1,15 +1,15 @@
-Dans le cadre du projet nous allons devoir récolter des informations au-près de spécialistes ou d'utilisateurs potentiels pour dégager un profil type et des besoins.
+Dans le cadre du projet nous allons devoir récolter des informations auprès de spécialistes ou d'utilisateurs potentiels pour dégager un profil type et des besoins.
 
 # Priorités
 
-Trois user stories ont été retenues. Celles-ci ont été triées par ordre dans l'ordre de priorité suivant : 
-1. le diplômé sans activité professionnel désireux de mettre en avant son expérience afin de trouver un emploi
+Trois user stories ont été retenues. Celles-ci ont été triées suivant l'ordre de priorité suivant : 
+1. le diplômé sans activité professionnelle désireux de mettre en avant son expérience afin de trouver un emploi
 1. le doctorant préparant son mémoire
 1. le chasseur d'images
 
 # Pistes
 
-Les piste principales vues avec M.BENEL sont les suivantes.
+Les pistes principales vues avec M.BENEL sont les suivantes.
 
 ## Etudiants
 
@@ -29,11 +29,11 @@ M.BENEL nous a aussi prévenu qu'il avait plusieurs contacts annexes qui pourrai
 
 ### Maître verrier
 
-Nous avons la possibilité de discuter avec un maître verrier, diplômée en histoire de l'art et en chimie. Cette personne est très pointue dans ce domaine et pourrait nous donner des informations sur les mœurs dans celui-ci entre autres. Elle est très intéressée par nôtre projet et se fera un grand plaisir de nous renseigner.
+Nous avons la possibilité de discuter avec un maître verrier, diplômée en histoire de l'art et en chimie. Cette personne est très pointue dans ce domaine et pourrait nous donner des informations sur les habitudes dans celui-ci entre autres. Elle est très intéressée par nôtre projet et se fera un grand plaisir de nous renseigner.
 
 ### Archiviste spécialiste des vitraux
 
-C'est une nouvelle archiviste à Troyes, diplômée en histoire de l'art qui pourra peut-être nous diriger vers des experts, ou nous informer sur les profils d'utilisateurs intéressés par nôtre projet.
+C'est une nouvelle archiviste à Troyes, diplômée en histoire de l'art qui pourra peut-être nous diriger vers des experts, ou nous informer sur les profils d'utilisateurs intéressés par notre projet.
 
 ### Professeur d'histoire
 
