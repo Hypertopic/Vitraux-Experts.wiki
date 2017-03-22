@@ -1,8 +1,20 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Vendredi 24/03
+
+_Réalisé pendant la séance :_
+- ...
+
+_À faire :_
+- ...
+
+# Inter-séance
+
+- ...
+
 ## Séance du Vendredi 17/03
 
-_Réalisé pendant la séance_
+_Réalisé pendant la séance :_
 - Création de l'équipe Slack
 - Sélection de 3 user stories principales (33, 34, 35, par ordre de priorité)
 - Découverte des différent utilisateurs
