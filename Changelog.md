@@ -11,7 +11,7 @@ _À faire :_
 ## Inter-séance
 
 - Création du wiki "Changelog"
-- Création du wiki "Pistes de personnes à contacter" (https://github.com/Hypertopic/Vitraux-Experts/wiki/Pistes-de-personnes-%C3%A0-contacter)
+- Création du wiki "Pistes de personnes à contacter" ([Ici])
 
 ## Séance du Vendredi 17/03
 
