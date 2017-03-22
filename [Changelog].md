@@ -23,5 +23,5 @@ _Réalisé pendant la séance :_
 
 _À faire :_
 - Rédiger les fonctionnalités en fonction des user stories
-- Créer le wiki changelog (au lieu de les mettre dans #avancee sur Slack)
-- Faire une résumé au sujet des différents utilisateurs ( @anguadi & @yacine  ) (edited)
+- ~~Créer le wiki changelog (au lieu de les mettre dans #avancee sur Slack)~~
+- ~~Faire une résumé au sujet des différents utilisateurs ( @anguadi & @yacine  ) (edited)~~
