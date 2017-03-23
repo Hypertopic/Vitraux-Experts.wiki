@@ -1,4 +1,4 @@
-Je suis un jeune diplômé de l’histoire de l’art ayant un travail alimentaire, je cherche à me faire une réputation en vue d’obtenir un poste en rapport avec ses compétences. Je participe à des discussions, notamment sur Facebook , entre passionnés de l’histoire de l’art au sujet des vitraux du 16ème siècle de Troyes. 
+Je suis un jeune diplômé de l’histoire de l’art ayant un travail alimentaire, je cherche à me faire une réputation en vue d’obtenir un poste en rapport avec mes compétences. Je participe à des discussions, notamment sur Facebook , entre passionnés de l’histoire de l’art au sujet des vitraux du 16ème siècle de Troyes. 
 
 J’ai découvert par l’intermédiaire de Sylvie BALCON (qui a récemment publié dans le Corpus Vitrearum un ouvrage sur la cathédrale de Troyes) une application proposant d’annoter une banque de photos de vitraux de l’Aube et souhaiterai apporter ma contribution au développement des connaissances autour de ces vitraux. 
 
