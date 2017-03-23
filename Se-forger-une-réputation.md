@@ -2,5 +2,5 @@ Je suis un jeune diplômé de l’histoire de l’art ayant un travail alimentai
 
 J’ai découvert par l’intermédiaire de Sylvie BALCON (qui a récemment publié dans le Corpus Vitrearum un ouvrage sur la cathédrale de Troyes) une application proposant d’annoter une banque de photos de vitraux de l’Aube et souhaiterai apporter ma contribution au développement des connaissances autour de ces vitraux. 
 
-Mon objectif à court terme serait de passer de « Novice » au sein de cette communauté à « membre particulièrement utile » et pourquoi pas d’ici quelques mois obtenir le badge d’expert 16eme siècle qui me permettrait de pouvoir agir sur la base de données d’image (modification suite à des soumissions d’autres membres).
-Cette reconnaissance par les pairs pourraient, peut être m'ouvrir les portes d'un emploi en adéquation avec mes attentes...
+Mon objectif à court terme serait de passer de « Novice » au sein de cette communauté à « membre particulièrement utile » et pourquoi pas d’ici quelques mois obtenir le "badge" d’expert 16eme siècle qui me permettrait de pouvoir agir sur la base de données d’image (modification suite à des soumissions d’autres membres).
+Cette reconnaissance par les pairs pourrait, peut être m'ouvrir les portes d'un emploi en adéquation avec mes attentes...
