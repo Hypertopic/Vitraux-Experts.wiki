@@ -2,6 +2,8 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 
 ## Séance du Vendredi 24/03
 
+_Présent : Clémentin, Ludovic, Reda, Rémy, Victor, Ayawo, Roland, Yacine_
+
 _Réalisé pendant la séance :_
 - ...
 
