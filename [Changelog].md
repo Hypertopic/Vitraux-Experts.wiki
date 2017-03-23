@@ -10,7 +10,7 @@ _À faire :_
 
 ## Regroupement Slack du Jeudi 23/03
 
-_Présent : Clémentin, Ludovic, Reda, Rémy, Victor, Ayawo, Roland, Yacine_
+_Présents : Clémentin, Ludovic, Reda, Rémy, Victor, Ayawo, Roland, Yacine_
 
 _Réalisé pendant le regroupement :_
 - Rédaction des fonctionnalités pour la User Story sur le "chômeur"
