@@ -8,6 +8,18 @@ _Réalisé pendant la séance :_
 _À faire :_
 - ...
 
+## Regroupement Slack du Jeudi 23/03
+
+_Réalisé pendant le regroupement :_
+- Rédaction des fonctionnalités pour la User Story sur le "chômeur"
+- Discussions et coordination, notamment au sujet du système de "points" (attribuer une marque de reconnaissance)
+- Avancée sur le kanban
+
+_À faire :_
+- Discuter avec les clients au sujet de l'attribution des marques de reconnaissance
+- Définir et rédiger les fonctionnalités des deux autres User Stories
+- Discussions autour des parties prenantes + mise en commun avec l'autre groupe
+
 ## Inter-séance
 
 - Création du wiki "Changelog"
@@ -22,6 +34,6 @@ _Réalisé pendant la séance :_
 - Création de 2 fonctionnalités
 
 _À faire :_
-- Rédiger les fonctionnalités en fonction des user stories
+- ~~Rédiger les fonctionnalités en fonction des user stories~~
 - ~~Créer le wiki changelog (au lieu de les mettre dans #avancee sur Slack)~~
 - ~~Faire une résumé au sujet des différents utilisateurs ( @anguadi & @yacine  ) (edited)~~
