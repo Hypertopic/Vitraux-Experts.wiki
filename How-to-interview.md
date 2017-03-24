@@ -22,6 +22,7 @@ Jusqu'à la fin du semestre
 - Avoir un compte facebook
 - Fournir à la plateforme certaines informations de votre compte (photo, nom, email)
 - Visibilité via la plateforme ?
+- Utiliser une autre plateforme ? (Pinterest..)
 ### Consulter les vitraux à déterminer
 - Différents états des vitraux (nos choix, leurs remarques)
 ### Consulter les vitraux indéterminés
