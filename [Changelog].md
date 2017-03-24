@@ -25,7 +25,7 @@ _Réalisé pendant le regroupement :_
 _À faire :_
 - Discuter avec les clients au sujet de l'attribution des marques de reconnaissance
 - Définir et rédiger les fonctionnalités des deux autres User Stories
-- Discussions autour des parties prenantes + mise en commun avec l'autre groupe
+- ~~Discussions autour des parties prenantes + mise en commun avec l'autre groupe~~
 
 ## Inter-séance
 
