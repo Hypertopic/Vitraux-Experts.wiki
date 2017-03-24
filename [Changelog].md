@@ -2,15 +2,16 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 
 ## Séance du Vendredi 24/03
 
-Présents : Clémentin, Ludovic,  Rémy, Victor, Ayawo,  Yacine, Mohamed, Pierre
+_Présents : Clémentin, Ludovic,  Rémy, Victor, Ayawo,  Yacine, Mohamed, Pierre_
 
 _Réalisé pendant la séance :_
-- carte mentale : https://mm.tt/870800606?t=Nz8nXwkW8o
-- création de la page : https://github.com/Hypertopic/Vitraux-Experts/wiki/How-to-interview
-- rédaction du modèle de mail et transmission à Mr Bénel
+- Carte mentale : https://mm.tt/870800606?t=Nz8nXwkW8o
+- Création de la page : https://github.com/Hypertopic/Vitraux-Experts/wiki/How-to-interview
+- Rédaction du modèle de mail et transmission à Mr Bénel
+- Discussion en rapport avec le choix des parties prenantes, les éventuelles conditions de rencontre etc
 
 _À faire :_
-- ...
+- Attendre les retours concernant les mails, puis agir en conséquence
 
 ## Regroupement Slack du Jeudi 23/03
 
