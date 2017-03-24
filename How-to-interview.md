@@ -21,6 +21,7 @@ Jusqu'à la fin du semestre
 ### Se connecter via Facebook
 - Avoir un compte facebook
 - Fournir à la plateforme certaines informations de votre compte (photo, nom, email)
+- Visibilité via la plateforme ?
 ### Consulter les vitraux à déterminer
 ### Consulter les vitraux indéterminés
 ### Consulter les vitraux en manque de source
