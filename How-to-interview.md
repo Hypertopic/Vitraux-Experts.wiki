@@ -34,4 +34,5 @@ Jusqu'à la fin du semestre
 ### Afficher les participations relatives à un vitrail
 ### Afficher l'implication d'un membre
 - Les autres membres peuvent voir l'historique de participation 👍 
-- Les autres membres peuvent voir 
+- Les autres membres peuvent voir de manière indicative si tu as beaucoup et bien participé (sans voir l'historique)
+
