@@ -1,7 +1,29 @@
 # How to interview
 
 ## Présentation du projet
-### Qui
-### Qui
-### Qui
-### Qui
+### Quoi ?
+Une plateforme qui réunit une base des vitraux avec autour une communauté de passionnés
+
+### Pourquoi ?
+
+### Qui ?
+Clients : Amateurs de vitraux (experts, doctorants, chasseurs d'images)
+L'équipe : Des étudiants
+
+### Comment ?
+Méthode agile : Pas de cahier des charges, l'utilisateur au centre des choix des fonctionnalités
+Technologie : Hypertopi, une technologie créée à l'UTT
+
+### Quand ?
+Jusqu'à la fin du semestre
+
+## Les fonctionnalités
+### Se connecter via Facebook
+### Consulter les vitraux à déterminer
+### Consulter les vitraux indéterminés
+### Consulter les vitraux en manque de source
+### Ajouter/ modifier les informations d'un vitrail
+### Ajouter/ modifier les sources des informations d'un vitrail
+### Afficher son expertise
+### Afficher les participations relatives à un vitrail
+### Afficher l'historique des participations d'un membre
