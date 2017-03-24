@@ -29,5 +29,6 @@ Jusqu'à la fin du semestre
 ### Ajouter/ modifier les informations d'un vitrail
 ### Ajouter/ modifier les sources des informations d'un vitrail
 ### Afficher son expertise
+- Différents systèmes pensés (points/badges/ ). Lequel vous parait le + intéréssant ? Autres idées?
 ### Afficher les participations relatives à un vitrail
 ### Afficher l'historique des participations d'un membre
