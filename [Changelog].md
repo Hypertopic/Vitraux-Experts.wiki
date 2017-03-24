@@ -3,7 +3,7 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 ## Séance du Vendredi 24/03
 
 _Réalisé pendant la séance :_
-- ...
+- début de carte mentale : https://mm.tt/870800606?t=Nz8nXwkW8o
 
 _À faire :_
 - ...
