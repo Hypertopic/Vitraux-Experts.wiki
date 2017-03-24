@@ -5,7 +5,9 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 Présents : Clémentin, Ludovic,  Rémy, Victor, Ayawo,  Yacine, Mohamed, Pierre
 
 _Réalisé pendant la séance :_
-- début de carte mentale : https://mm.tt/870800606?t=Nz8nXwkW8o
+- carte mentale : https://mm.tt/870800606?t=Nz8nXwkW8o
+- création de la page : https://github.com/Hypertopic/Vitraux-Experts/wiki/How-to-interview
+- rédaction du modèle de mail et transmission à Mr Bénel
 
 _À faire :_
 - ...
