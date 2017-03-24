@@ -19,7 +19,8 @@ Jusqu'à la fin du semestre
 
 ## Les fonctionnalités
 ### Se connecter via Facebook
-- Avoir un compte facebook et fournir à la plateforme certaines informations de votre compte (photo, nom, email)
+- Avoir un compte facebook
+- Fournir à la plateforme certaines informations de votre compte (photo, nom, email)
 ### Consulter les vitraux à déterminer
 ### Consulter les vitraux indéterminés
 ### Consulter les vitraux en manque de source
