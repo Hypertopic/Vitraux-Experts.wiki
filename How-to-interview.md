@@ -12,7 +12,7 @@ L'équipe : Des étudiants
 
 ### Comment ?
 Méthode agile : Pas de cahier des charges, l'utilisateur au centre des choix des fonctionnalités
-Technologie : Hypertopi, une technologie créée à l'UTT
+Technologie : Hypertopic, une technologie créée à l'UTT
 
 ### Quand ?
 Jusqu'à la fin du semestre
