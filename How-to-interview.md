@@ -23,6 +23,7 @@ Jusqu'à la fin du semestre
 - Fournir à la plateforme certaines informations de votre compte (photo, nom, email)
 - Visibilité via la plateforme ?
 ### Consulter les vitraux à déterminer
+- Différents états des vitraux
 ### Consulter les vitraux indéterminés
 ### Consulter les vitraux en manque de source
 ### Ajouter/ modifier les informations d'un vitrail
