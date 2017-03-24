@@ -2,6 +2,8 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 
 ## Séance du Vendredi 24/03
 
+Présents : Clémentin, Ludovic,  Rémy, Victor, Ayawo,  Yacine, Mohamed, Pierre
+
 _Réalisé pendant la séance :_
 - début de carte mentale : https://mm.tt/870800606?t=Nz8nXwkW8o
 
