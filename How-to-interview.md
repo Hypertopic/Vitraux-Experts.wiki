@@ -36,4 +36,4 @@ Jusqu'à la fin du semestre
 ### Afficher l'implication d'un membre
 - Les autres membres peuvent voir l'historique de participation 👍 
 - Les autres membres peuvent voir de manière indicative si tu as beaucoup et bien participé (sans voir l'historique)
-
+### Questions sur l'export : Qu'est-il intéressant d'exporter pour un mémoire ?
