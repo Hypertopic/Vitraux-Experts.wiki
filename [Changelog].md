@@ -1,5 +1,17 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Vendredi 31/03
+
+_Réalisé pendant la séance :_
+- Définitions des personnes à interviewer
+- Rédaction des questions
+- Fonctionnalités de la 2e US (#34)
+- Rendez-vous avec Flavie fixé pour Vendredi 14 de 11h à 13h
+
+_À faire :_
+- En attente de la réponse de Anne-Claire pour fixer le rendez-vous
+- Être au point sur le questions ?
+
 ## Séance du Vendredi 24/03
 
 _Présents : Clémentin, Ludovic,  Rémy, Victor, Ayawo,  Yacine, Mohamed, Pierre_
