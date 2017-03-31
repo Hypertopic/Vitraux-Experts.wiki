@@ -7,6 +7,16 @@ Trois user stories ont été retenues. Celles-ci ont été triées suivant l'ord
 1. le doctorant préparant son mémoire
 1. le chasseur d'images
 
+# Contacts
+
+>**Anne-Claire Garbe**  
+>Conservatrice de patrimoine, chef du projet "Cité du vitrail"  
+>anne-claire.garbe@aube.fr  
+
+>**Flavie Vincent Petit**  
+>Restauratrice à la Cité du Vitrail  
+>flavievps@me.com  
+
 # Pistes
 
 Les pistes principales vues avec M.BENEL sont les suivantes.
