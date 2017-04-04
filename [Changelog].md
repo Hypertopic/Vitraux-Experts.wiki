@@ -11,6 +11,7 @@ _Réalisé pendant la séance :_
 _À faire :_
 - En attente de la réponse de Anne-Claire pour fixer le rendez-vous
 - Être au point sur le questions ?
+- Ajouter les labels "US" aux fonctionnalités concernées
 
 ## Séance du Vendredi 24/03
 
