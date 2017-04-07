@@ -1,5 +1,16 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Vendredi 07/04
+
+_Réalisé pendant la séance :_
+- Prise en main de Git/Cucumber
+- Réalisation de scénarios
+- Premier push et validation des features
+
+_À faire :_
+- Réaliser l'ensemble des scénarios
+- Valider toutes les features en attente
+
 ## Séance du Vendredi 31/03
 
 _Réalisé pendant la séance :_
