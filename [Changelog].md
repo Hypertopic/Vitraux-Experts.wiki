@@ -2,7 +2,7 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 ## Séance du Jeudi 13/04
 
 _Réalisé pendant la séance :_
-_Présents : Ludovic,
+_Présents : Clémentin, Ludovic, Victor, yacine, anguadi, juandonito,...
 
 - Réalisation de scénarios
 - Commentaires / Validation de scenarios
