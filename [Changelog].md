@@ -1,4 +1,18 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
+## Séance du Jeudi 13/04
+
+_Réalisé pendant la séance :_
+_Présents : Ludovic,
+
+- Réalisation de scénarios
+- Commentaires / Validation de scenarios
+- Mise à jour de la carte mentale (discussion autour des attributs d'un vitrail) : https://www.mindmeister.com/870800606?t=Nz8nXwkW8o
+- Ajout les 4 champs ( Scénario, Tests de Recette, Maquette, Implémentation) sur chacune des issues pour pouvoir suivre l'avancement des features sans créer X colonnes dans le kanban (travail à plusieurs en // possible)
+
+_À faire :_
+- Finaliser les derniers scénarios
+- Préparer les questions pour l'entretient de Vendredi 12h-13h
+
 
 ## Séance du Vendredi 07/04
 
