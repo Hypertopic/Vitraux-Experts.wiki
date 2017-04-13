@@ -12,12 +12,12 @@ Trois user stories ont été retenues. Celles-ci ont été triées suivant l'ord
 >**Anne-Claire Garbe**  
 >Conservatrice de patrimoine, chef du projet "Cité du vitrail"  
 >anne-claire.garbe@aube.fr  
-Vendredi 28 — ?
+>_Vendredi 28 Avril : ?_
 
 >**Flavie Vincent Petit**  
 >Restauratrice à la Cité du Vitrail  
 >flavievps@me.com  
-Vendredi 14 — 12h-13h
+>_Vendredi 14 Avril : 12h-13h_
 
 # Pistes
 
