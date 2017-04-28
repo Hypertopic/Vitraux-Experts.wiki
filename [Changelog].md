@@ -1,11 +1,20 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+
+## Séance du Vendredi 28/04
+_Présents : 
+
+_Réalisé pendant la séance :_
+
+- Tests de recette avec Capybara
+
 ## Séance du Vendredi 14/04
 _Présents : Rémy, Reda, Ludovic, Victor, Yacine, Roland,Aywo
 
 _Réalisé pendant la séance :_
 
 - préparation de l'entretien
+- ITW Flavie
 
 ## Séance du Jeudi 13/04
 
