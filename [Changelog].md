@@ -7,6 +7,7 @@ _Présents :
 _Réalisé pendant la séance :_
 
 - Tests de recette avec Capybara
+- Création du dossier step_definitions et de l'ensemble des fichiers .rb
 
 ## Séance du Vendredi 14/04
 _Présents : Rémy, Reda, Ludovic, Victor, Yacine, Roland,Aywo
