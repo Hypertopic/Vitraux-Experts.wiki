@@ -1,13 +1,22 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Vendredi 04/05
+_Présents : Ludo, Victor, Clementin, Pierre
+
+_Réalisé pendant la séance :_
+
+- Avancée sur les maquettes
+- Création d'une nouvelle fonctionnalité (Afficher les informations sur un vitrail)
+
 
 ## Séance du Vendredi 28/04
-_Présents : 
+_Présents :
 
 _Réalisé pendant la séance :_
 
 - Tests de recette avec Capybara
 - Création du dossier step_definitions et de l'ensemble des fichiers .rb
+- Interview d'Anne Claire
 
 ## Séance du Vendredi 14/04
 _Présents : Rémy, Reda, Ludovic, Victor, Yacine, Roland,Aywo
