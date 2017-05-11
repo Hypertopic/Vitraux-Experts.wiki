@@ -1,6 +1,6 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
-## Séance du Jeudi 10/05
+## Séance du Jeudi 11/05
 _Présents : Ludo, Victor, Clementin, Pierre
 
 _Réalisé pendant la séance :_
