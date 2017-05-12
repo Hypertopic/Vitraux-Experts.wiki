@@ -1,7 +1,22 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Vendredi 12/05
+_Présents :  Victor, Clementin, Pierre,Ludo,..
+
+_Réalisé pendant la séance :_
+
+- points sur les features, selection des principales à attaquer pour livrer un proto rapidement
+
+- Choix d'architecture technique et répartition des rôles : 
+* Architecture REST 
+* Equipe  backend : étudier la possibilité de le faire en Node JS
+* Equipe frontend : étudier la possibilité de le faire en React Js
+* les autres : terminer les features + maquettes
+
+
+
 ## Séance du Jeudi 11/05
-_Présents : Ludo, Victor, Clementin, Pierre
+_Présents :  Victor, Clementin, Pierre
 
 _Réalisé pendant la séance :_
 
