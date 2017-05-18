@@ -1,9 +1,11 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
 ## Séance du Jeudi 18/05
-_Présents :  
+_Présents :  Ludo, Remy,...
 
 _Réalisé pendant la séance :_
+
+Kanban Sprint final reprenant les fonctionnalité décidées lors de la dernière séance
 
 ## Séance du Vendredi 12/05
 _Présents :  tout le groupe
