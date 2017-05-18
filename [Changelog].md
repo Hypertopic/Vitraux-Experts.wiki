@@ -1,5 +1,10 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Jeudi 18/05
+_Présents :  
+
+_Réalisé pendant la séance :_
+
 ## Séance du Vendredi 12/05
 _Présents :  tout le groupe
 
