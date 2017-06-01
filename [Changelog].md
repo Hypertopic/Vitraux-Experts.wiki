@@ -1,5 +1,16 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
+## Séance du Jeudi 01/06
+_Présents :  Ludo, Remy, Pierre,  Clementin
+
+_Réalisé pendant la séance :_
+
+Livraison du backend (nodejs) permettant le développement des 2 1eres fonctionnalités (consulter la liste des vitraux + consulter le détail d'un vitrail) + réalisation des tests fonctionnels de l'API
+Ajouts de sous catégories de tâches dans les tickets
+
+Publication de l'API sur https://github.com/Shyked/Vitraux-Experts-dev
+
+
 ## Séance du Jeudi 18/05
 _Présents :  Ludo, Remy, Pierre, Reda, Clementin
 
