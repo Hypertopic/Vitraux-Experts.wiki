@@ -1,6 +1,17 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 
 ## Séance du Jeudi 01/06
+
+_Réalisé pendant la séance :_
+
+Modification des des tests fonctionnels de l'API
+
+Publication de l'IHM sur https://github.com/juandonito/vitraux-experts-front
+
+Débuts des tests fonctionnels avec Capybara
+
+
+## Séance du Jeudi 01/06
 _Présents :  Ludo, Remy, Pierre,  Clementin
 
 _Réalisé pendant la séance :_
