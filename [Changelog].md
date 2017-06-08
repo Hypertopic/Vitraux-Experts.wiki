@@ -5,9 +5,10 @@ _Réalisé pendant la séance :_
 
 Reprise du code Porphyry pour le front  sur un nouveau repo : https://github.com/chivaa/Porphyry/tree/v7
 
-Back : stockage des commentaires et création des WS et tests associés
-
-WIP : stockage des Sources : TEST à faire
+Back : 
+stockage des commentaires et création des WS et tests associés
+stockage des Sources + TEST OK
+=> lire le readme pour l'installation du back
 
 ## Séance du Jeudi 01/06
 
