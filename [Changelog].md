@@ -1,4 +1,10 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
+## Séance du Jeudi 08/06 
+
+_Réalisé pendant la séance :_
+
+Reprise du code Porphyry pour le front
+Back : stockage des commentaires
 
 ## Séance du Jeudi 01/06
 
