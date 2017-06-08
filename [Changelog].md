@@ -3,7 +3,7 @@ Ce document a pour but de répertorier ce qui a été fait à chaque séance et 
 
 _Réalisé pendant la séance :_
 
-Reprise du code Porphyry pour le front  sur un nouveau repo : A INDIQUER ICI
+Reprise du code Porphyry pour le front  sur un nouveau repo : https://github.com/chivaa/Porphyry/tree/v7
 
 Back : stockage des commentaires et création des WS et tests associés
 WIP : stockage des Sources : TEST à faire
