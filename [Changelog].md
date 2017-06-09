@@ -1,4 +1,13 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
+
+## Séance du Vendredi 09/06 
+
+_Réalisé pendant la séance :_
+
+Ajout de documentation afin de pouvoir lancer les tests fonctionnels sous windows :
+
+https://github.com/Hypertopic/Vitraux-Experts/wiki/DEV
+
 ## Séance du Jeudi 08/06 
 
 _Réalisé pendant la séance :_
