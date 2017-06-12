@@ -28,7 +28,7 @@ Cucumber complains that you need ANSICON to get console colors because Windows d
 
 ensuite si on relance un test, le navigateur doit s'ouvrir et les tests se lancer avec de jolis couleurs (sans les couleurs on ne comprend pas ce qui se passe)
 
->bundle exec cucumber features/rechercheintervenant.feature
+>bundle exec cucumber features/
 
 
 un peu d'aide  ?
