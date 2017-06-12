@@ -6,7 +6,7 @@ tests fonctionnels avec Cucumber et Capybara déclarés dans /features
 
 Pour lancer les tests de l'interface :
 
-install ruby nécéssaire sur le poste 
+install ruby 2.3 (MAX) nécéssaire sur le poste 
 https://rubyinstaller.org/downloads/
 
 vérifier que le repertoire de Ruby/bin est bien dans la PATH  (windows normalement c'est fait en auto)
