@@ -1,4 +1,7 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
+## Semaine finale 
+
+Livraison du front et des tests associés
 
 ## Séance du Vendredi 09/06 
 
