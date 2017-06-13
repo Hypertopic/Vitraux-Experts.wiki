@@ -1,7 +1,12 @@
 Ce document a pour but de répertorier ce qui a été fait à chaque séance et ce qui doit être fait dans un futur proche.
 ## Semaine finale 
 
-Livraison du front et des tests associés
+Livraison du front et des tests associés pour les fonctionnalités 
+ * Liste des vitraux https://github.com/Hypertopic/Vitraux-Experts/issues/96
+ * Détail d'un vitrail  https://github.com/Hypertopic/Vitraux-Experts/issues/84
+Ajout de la fonctionnalité like / dislike comment dans le backend... reste à faire implémentation + tests fonctionnels IHM  https://github.com/Hypertopic/Vitraux-Experts/issues/94
+Ajout de sources (get et post) dans le backend... reste à faire implémentation + tests fonctionnels IHM
+https://github.com/Hypertopic/Vitraux-Experts/issues/55
 
 ## Séance du Vendredi 09/06 
 
