@@ -4,7 +4,7 @@ INSERT WIKI HERE
 
 2) Core Project (Pierre)
 - [Identification des personae / fonctionnalités / scénarios](https://github.com/Hypertopic/Vitraux-Experts/wiki/Personnae-et-scenario)
-- [Rencontre des parties prenantes](https://github.com/Hypertopic/Vitraux-Experts/wiki/INTRW-Compte-rendu-intervie)
+- [Rencontre des parties prenantes](https://github.com/Hypertopic/Vitraux-Experts/wiki/INTRW-Compte-rendu-interview)
 - [Priorisation des fonctionnalités](https://github.com/Hypertopic/Vitraux-Experts/projects/3)
 
 3) Résultat obtenu (Victor)
