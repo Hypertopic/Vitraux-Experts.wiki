@@ -15,7 +15,7 @@ INSERT WIKI HERE
 
 4) Conclusion et ouverture (Clémentin)
 
-## Etat de l'application
+## 4) Etat de l'application
 
 Actuellement, l'application gère les vitraux provenant de la banque Hypertopic. Elle permet de : 
 - les afficher sous forme d'une liste
