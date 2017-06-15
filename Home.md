@@ -8,11 +8,11 @@ INSERT WIKI HERE
 
 3) Rencontre des parties prenantes
 
-INSERT WIKI HERE 
+https://github.com/Hypertopic/Vitraux-Experts/wiki/INTRW-Compte-rendu-interview
 
 4) Priorisation des fonctionnalités
 
-INSERT WIKI HERE 
+https://github.com/Hypertopic/Vitraux-Experts/projects/3
 
 5) Résultat obtenu
 
