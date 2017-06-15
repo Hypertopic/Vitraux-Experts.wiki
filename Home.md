@@ -2,7 +2,7 @@
 
 INSERT WIKI HERE 
 
-2) Core Project
+2) Core Project (Pierre)
 - Identification des personae / fonctionnalités / scénarios
 - Rencontre des parties prenantes
 https://github.com/Hypertopic/Vitraux-Experts/wiki/INTRW-Compte-rendu-interview
