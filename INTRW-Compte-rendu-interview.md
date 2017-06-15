@@ -2,9 +2,11 @@ Flavie
 https://docs.google.com/document/d/18iCfvUglHOER3h1U62I4NJ_6IeTjCjIT7nLfCf9jL0c/edit?usp=sharing
 
 Les fonctionnalités mises en avant lors de cet entretien :
-*
-*
-*
+ *
+
+ *
+
+ *
 
 
 Anne-Claire  
