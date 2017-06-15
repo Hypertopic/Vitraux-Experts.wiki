@@ -9,7 +9,7 @@ INSERT WIKI HERE
 
 3) Résultat obtenu (Victor)
 
-Démonstration de l'application : [Demo](http://localhost:3000/)
+Démonstration de l'application : [Démo](http://localhost:3000/)
 
 4) Conclusion et ouverture (Clémentin)
 
