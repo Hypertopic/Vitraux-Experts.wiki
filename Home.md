@@ -1,7 +1,6 @@
 # 1) Présentation du projet (Clémentin)
 
-INSERT WIKI HERE 
-
+Ce projet est issue d'une réflexion à propos de l'intérêt suscité autour des vitraux. 
 # 2) Core Project (Pierre)
 - [Identification des personae / fonctionnalités / scénarios](https://github.com/Hypertopic/Vitraux-Experts/wiki/Personnae-et-scenario)
 - [Rencontre des parties prenantes](https://github.com/Hypertopic/Vitraux-Experts/wiki/INTRW-Compte-rendu-interview)
