@@ -9,10 +9,10 @@ https://github.com/Hypertopic/Vitraux-Experts/wiki/INTRW-Compte-rendu-interview
 - Priorisation des fonctionnalités
 https://github.com/Hypertopic/Vitraux-Experts/projects/3
 
-5) Résultat obtenu
+3) Résultat obtenu
 
 INSERT DEMO HERE
 
-6) Conclusion et ouverture
+4) Conclusion et ouverture
 
 INSERT WIKI HERE 
