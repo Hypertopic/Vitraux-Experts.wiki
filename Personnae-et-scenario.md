@@ -1,4 +1,4 @@
-# Liste des personnae
+# Liste des personnae  envisagées par l'équipe
 
 Chasseur d'image : 
 
@@ -14,4 +14,4 @@ https://github.com/Hypertopic/Vitraux-Experts/wiki/Restauratrice-de-vitrail
 
 # Liste des scénario
 
-Les fonctionnalités
+Les fonctionnalités envisagées par l'équipe
