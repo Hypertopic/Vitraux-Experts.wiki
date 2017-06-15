@@ -15,4 +15,27 @@ INSERT WIKI HERE
 
 4) Conclusion et ouverture (Clémentin)
 
-INSERT WIKI HERE 
+## Etat de l'application
+
+Actuellement, l'application gère les vitraux provenant de la banque Hypertopic. Elle permet de : 
+- les afficher sous forme d'une liste
+- afficher un vitrail de manière plus détaillée
+- commenter le vitrail
+- mettre en avant un commentaire pertinent
+
+## Évolutions
+
+Afin de 
+### Trouver les vitraux en fonction de l'intérêt
+- Consulter les vitraux récemment ajoutés
+- Consulter les vitraux en manque de source
+- Consulter les vitraux indéterminés
+- Consulter les vitraux par spécificité (type et époque)
+
+### Améliorer la banque de vitraux collaborativement
+- Ajouter/ modifier les sources d'un vitrail
+- Ajouter/ modifier les informations d'un vitrail
+
+### Permettre aux utilisateurs de montrer leur expertise
+- Afficher l'historique de participation d'un membre
+- Afficher l'historique de participation d'un membre relative à un vitrail
