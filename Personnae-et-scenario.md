@@ -12,9 +12,7 @@ Restauratrice de vitrail :
 
 https://github.com/Hypertopic/Vitraux-Experts/wiki/Restauratrice-de-vitrail
 
-# Liste des scénario
-
-Les fonctionnalités envisagées par l'équipe
+# Liste des fonctionnalités envisagées par l'équipe avant entretien avec les parties prennantes
 
 ### Se connecter via Facebook
 - Avoir un compte facebook
