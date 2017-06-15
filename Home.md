@@ -10,7 +10,6 @@ INSERT WIKI HERE
 3) Résultat obtenu (Victor)
 
 Démonstration de l'application : [Démo](http://localhost:3000/)
-
 Exemple de vitrail sans lieu : [Vitrail](http://localhost:3000/item/Vitraux%20-%20Dr.%20Krieger/452c13a09f275ea0ee5e79ff37bfd1d1806be85a)
 
 4) Conclusion et ouverture (Clémentin)
