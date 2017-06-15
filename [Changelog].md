@@ -5,7 +5,7 @@ Livraison du front et des tests associés pour les fonctionnalités
  * Liste des vitraux https://github.com/Hypertopic/Vitraux-Experts/issues/96
  * Détail d'un vitrail  https://github.com/Hypertopic/Vitraux-Experts/issues/84
 
-Ajout de la fonctionnalité like / dislike comment dans le backend... reste à faire implémentation + tests fonctionnels IHM  https://github.com/Hypertopic/Vitraux-Experts/issues/94
+Ajout de la fonctionnalité like / dislike comment dans le backend + implémentation + tests fonctionnels IHM  https://github.com/Hypertopic/Vitraux-Experts/issues/94
 
 Ajout de sources (get et post) dans le backend... reste à faire implémentation + tests fonctionnels IHM
 https://github.com/Hypertopic/Vitraux-Experts/issues/55
