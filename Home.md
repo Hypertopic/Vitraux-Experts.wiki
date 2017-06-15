@@ -12,7 +12,7 @@ https://github.com/Hypertopic/Vitraux-Experts/projects/3
 
 3) Résultat obtenu (Victor)
 
-http://localhost:3000/
+[DEMO](http://localhost:3000/)
 
 4) Conclusion et ouverture (Clémentin)
 
