@@ -10,6 +10,7 @@ INSERT WIKI HERE
 3) Résultat obtenu (Victor)
 
 Démonstration de l'application : [Démo](http://localhost:3000/)
+Exemple de vitrail sans lieu :
 
 4) Conclusion et ouverture (Clémentin)
 
