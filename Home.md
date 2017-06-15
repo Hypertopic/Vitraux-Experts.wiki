@@ -25,7 +25,6 @@ Actuellement, l'application gère les vitraux provenant de la banque Hypertopic.
 
 ## Évolutions
 
-Afin de 
 ### Trouver les vitraux en fonction de l'intérêt
 - Consulter les vitraux récemment ajoutés
 - Consulter les vitraux en manque de source
