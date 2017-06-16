@@ -1,7 +1,7 @@
 # 1) Présentation du projet
 
 Ce projet est issue d'une réflexion à propos de l'intérêt suscité autour des vitraux. 
-Nous avons déterminé plusieurs utilisateurs type qui ont débouché sur des fonctionnalités et des scénarios d'utilisation de la plateforme. Nous avons ensuite rencontré des personnes faisant parti des utilisateurs type afin de prioriser certaines fonctionnalités.
+A partir de récits utilisateurs nous avons déterminé plusieurs utilisateurs type qui ont débouché sur des fonctionnalités et des scénarios d'utilisation de la plateforme. Nous avons ensuite rencontré des personnes faisant parti des utilisateurs type afin de prioriser certaines fonctionnalités.
 
 Puis, nous avons réalisé les maquettes représentant les différents scénarios d'utilisation pour enfin développer les fonctionnalités sous forme de site-web.
 
