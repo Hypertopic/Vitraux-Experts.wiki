@@ -2,7 +2,7 @@ Pour lancer l'application Vitraux-expert il va vous falloir opérations. Vous de
 
 Dans un premier temps récupérez il vous setup tout le back end:
 - Cloner le répo du back que vous pouvez trouver [ici](https://github.com/Shyked/Vitraux-Experts-dev)
-- Installer MariaDB et suivre le process indiqué dans le readme du répo back. Si vous avez des difficultés à lancer le script "vitraux-db.sql" dans la console via la commande Source chemin_du_dossier\vitraux-db.sql. Vous pouvez toujours lancer l'application HeidiSQL, créer une base de données nommée vitraux-db et éxecuter le fichier vitraux-db.sql par la suite.
+- Installer MariaDB et suivre le process indiqué dans le readme du répo back. Si vous avez des difficultés à lancer le script "vitraux-db.sql" dans la console via la commande "Source chemin_du_dossier\vitraux-db.sql". Vous pouvez toujours lancer l'application HeidiSQL, créer une base de données nommée vitraux-db et éxecuter le fichier vitraux-db.sql par la suite.
 
 Une fois que vous en êtes la, vous avez setup le back et vous pouvez donc lancer l'API en ouvrant un invite de commande dans le dossier du back avec la commande "node app.js".
 
