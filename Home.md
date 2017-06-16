@@ -27,6 +27,7 @@ Actuellement, l'application gère les vitraux provenant de la banque Hypertopic.
 - afficher un vitrail de manière plus détaillée
 - commenter le vitrail
 - mettre en avant un commentaire pertinent
+- rechercher un vitrail avec son nom
 
 ## Évolutions
 
